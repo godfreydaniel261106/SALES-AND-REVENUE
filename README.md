@@ -86,6 +86,3 @@ This project improves skills in:
 
 ---
 
-# Author
-
-Gnana Gayathiri
